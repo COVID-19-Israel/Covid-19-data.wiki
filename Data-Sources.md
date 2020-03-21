@@ -1,14 +1,14 @@
 World Wide:
 * https://github.com/CSSEGISandData/COVID-19 - Dashboard operated by the John Hopkins University Center for Systems Science and Engineering, updates daily at 23:59
 
-* https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide - provides good information in Europe, lack of detailes regarding provinces/districts inside countries. 
-
 China foucesed:
 * https://github.com/GuangchuangYu/nCov2019
 
 * https://ncov.dxy.cn/ncovh5/view/pneumonia
 
 Europe:
+      * https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide - provides good information in Europe, lack of detailes regarding provinces/districts inside countries. 
+
      * Italy:
         https://github.com/pcm-dpc/COVID-19
 
