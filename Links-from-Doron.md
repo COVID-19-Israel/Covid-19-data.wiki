@@ -1,4 +1,4 @@
-Italy info, by  Includes a redirection to csv's with all the info:
+Italy info:
 https://cmmid.github.io/topics/covid19/current-patterns-transmission/italy-time-varying-transmission.html
 
 Germany info, by the Robert Koch institute (responsable for public healt in Germany):
