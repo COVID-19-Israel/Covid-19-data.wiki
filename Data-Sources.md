@@ -1,13 +1,34 @@
 World Wide:
-* https://github.com/CSSEGISandData/COVID-19 - Dashboard operated by the Johns Hopkins University Center for Systems Science and Engineering, updates daily at 23:59
+* https://github.com/CSSEGISandData/COVID-19 - Dashboard operated by the John Hopkins University Center for Systems Science and Engineering, updates daily at 23:59
 
-* https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide - provides good information in Europe, lake of detailes regarding provinces/districts inside countries. 
+* https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide - provides good information in Europe, lack of detailes regarding provinces/districts inside countries. 
 
-in UK:
-https://github.com/tomwhite/covid-19-uk-data
+China foucesed:
+* https://github.com/GuangchuangYu/nCov2019
 
-in Italy:
-https://github.com/pcm-dpc/COVID-19
+* https://ncov.dxy.cn/ncovh5/view/pneumonia
 
+Europe:
+    * UK:
+        https://github.com/tomwhite/covid-19-uk-data
+
+    * Italy:
+        https://github.com/pcm-dpc/COVID-19
+
+    * Germany:
+        https://npgeo-corona-npgeo-de.hub.arcgis.com/
+
+    * Spain:
+        ???????
+
+    * Italy:
+        https://www.arcgis.com/apps/opsdashboard/index.html#/b0c68bce2cce478eaac82fe38d4138b1
+
+    * France:
+        https://www.arcgis.com/apps/opsdashboard/index.html#/5e09dff7cb434fb194e22261689e2887
+
+    * Netharlends:
+          https://www.arcgis.com/apps/opsdashboard/index.html#/cfc2084c995c40e7ae72254029bf6251
+ 
 
 
