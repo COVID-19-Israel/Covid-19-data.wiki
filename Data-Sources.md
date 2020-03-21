@@ -9,6 +9,5 @@ World Wide:
 
 * https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide - provides good information in Europe, lake of detailes regarding provinces/districts inside countries. 
 
-* https://qap.ecdc.europa.eu/public/extensions/COVID-19/COVID-19.html
 
 
