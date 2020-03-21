@@ -1,7 +1,7 @@
-Italy info:
+Italy info, with visualization:
 https://cmmid.github.io/topics/covid19/current-patterns-transmission/italy-time-varying-transmission.html
 
-Germany info, by the Robert Koch institute (responsable for public healt in Germany):
+Germany info, by the Robert Koch institute, with visualization:
 https://experience.arcgis.com/experience/478220a4c454480e823b17327b2bf1d4
 
 kaggle chalenge regarding covid-19:
