@@ -13,6 +13,9 @@ https://qap.ecdc.europa.eu/public/extensions/COVID-19/COVID-19.html
 worldometer:
 https://www.worldometers.info/coronavirus/
 
+Corona monitor app:
+https://shiny.john-coene.com/coronavirus/
+
 Italy info, with visualization:
 https://cmmid.github.io/topics/covid19/current-patterns-transmission/italy-time-varying-transmission.html
 
