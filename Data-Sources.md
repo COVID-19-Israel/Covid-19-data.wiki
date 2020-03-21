@@ -9,14 +9,14 @@ China foucesed:
 * https://ncov.dxy.cn/ncovh5/view/pneumonia
 
 Europe:
-    * UK:
-        https://github.com/tomwhite/covid-19-uk-data
-
     * Italy:
         https://github.com/pcm-dpc/COVID-19
 
     * Germany:
         https://npgeo-corona-npgeo-de.hub.arcgis.com/
+    
+    * UK:
+        https://github.com/tomwhite/covid-19-uk-data
 
     * Spain:
         ???????
