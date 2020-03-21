@@ -9,26 +9,20 @@ China foucesed:
 * https://ncov.dxy.cn/ncovh5/view/pneumonia
 
 Europe:
-    * Italy:
+     * Italy:
         https://github.com/pcm-dpc/COVID-19
 
-    * Germany:
-        https://npgeo-corona-npgeo-de.hub.arcgis.com/
-    
-    * UK:
-        https://github.com/tomwhite/covid-19-uk-data
+     * Germany:
+         https://npgeo-corona-npgeo-de.hub.arcgis.com/
+     
+     * UK:
+         https://github.com/tomwhite/covid-19-uk-data
 
-    * Spain:
-        ???????
+     * Spain:
+         ???????
 
-    * Italy:
-        https://www.arcgis.com/apps/opsdashboard/index.html#/b0c68bce2cce478eaac82fe38d4138b1
+     * France:
+         https://www.arcgis.com/apps/opsdashboard/index.html#/5e09dff7cb434fb194e22261689e2887
 
-    * France:
-        https://www.arcgis.com/apps/opsdashboard/index.html#/5e09dff7cb434fb194e22261689e2887
-
-    * Netharlends:
-          https://www.arcgis.com/apps/opsdashboard/index.html#/cfc2084c995c40e7ae72254029bf6251
- 
-
-
+     * Netharlends:
+           https://www.arcgis.com/apps/opsdashboard/index.html#/cfc2084c995c40e7ae72254029bf6251
