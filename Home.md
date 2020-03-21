@@ -1,19 +1,13 @@
-UPDATE AFTER ZOOM CALL
-
-Our main goal for the next two days - understand if the steps taken in Israel have managed to stop exponential growth of inffections.
+Main goal for the week - understand how the lockdown in Israel influenced corona outbreak.
 
 Our job is to is to build a DB of corona outbreak throwout the world, using open source information. This includes:
 1. Defining the necessary data for our DB. 
-2. Finding the data, scraping/downloading it, and parsing it to a decided format.
+2. Finding the data, scraping/downloading it, and parsing it.
 3. Create the DB, load information to it, and enable a user friendly way to preform analysis on it.  
 
-Research questions:
-1. Effectivnies of the quarantine: How much time untill we can see a drop in cases after lockdown starts?
-2. How to catagorize different types of quarantine? 
+Example research questions:
+1. Number of infected people throwout a defined period of time in areas containing more then 100,000 residents that where in quarantine before 20/3/2020
+2. How many corona tests were down in areas where there was quarantine?
 
-Steps: 1. Find good resources. 2. Download data of US and UK automaticly. 3. Have a good way to analayzie - include lockdown policy of each area. Try to get data as accurate for each county as possible. After, we can join data if necesaery. 4. Create (or find) good place for sharing info
-
-Currently we have:
-* Must read articles.
-* Important links.
-* Data sources.
+Data Fields:
+Geographic area (to maximum detail), time, total population, number of infected people (with distribution of age, sex, backround illnesses), number of dead, number of released, number of tests, number of epidemiology teams, time of lockdown.
