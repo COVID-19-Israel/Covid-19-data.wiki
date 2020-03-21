@@ -27,3 +27,6 @@ https://www.kaggle.com/c/covid19-global-forecasting-week-1
 
 Dashboards:
 https://covid19dashboards.com/
+
+European data:
+https://ourworldindata.org/coronavirus-source-data
