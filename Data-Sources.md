@@ -1,6 +1,9 @@
 World Wide:
 * https://github.com/CSSEGISandData/COVID-19 - Dashboard operated by the John Hopkins University Center for Systems Science and Engineering, updates daily at 23:59
 
+* kaggle chalenge regarding covid-19: https://www.kaggle.com/c/covid19-global-forecasting-week-1
+
+
 China foucesed:
 * https://github.com/GuangchuangYu/nCov2019
 
