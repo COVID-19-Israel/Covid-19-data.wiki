@@ -7,6 +7,9 @@ https://www.cdc.gov/
 WHO:
 https://www.who.int/
 
+ECDC:
+https://qap.ecdc.europa.eu/public/extensions/COVID-19/COVID-19.html
+
 Italy info, with visualization:
 https://cmmid.github.io/topics/covid19/current-patterns-transmission/italy-time-varying-transmission.html
 
