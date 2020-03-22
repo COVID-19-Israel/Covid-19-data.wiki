@@ -10,6 +10,8 @@ China foucesed:
 * https://ncov.dxy.cn/ncovh5/view/pneumonia
 
 Europe:
+      * https://github.com/covid19-eu-zh/covid19-eu-data
+
       * https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide - provides good information in Europe, lack of detailes regarding provinces/districts inside countries. 
 
      * Italy:
