@@ -36,3 +36,6 @@ https://ourworldindata.org/coronavirus-source-data
 
 Isreal:
 https://covid19data.co.il/
+
+Data sheet with usefull links:
+https://docs.google.com/document/d/1mNdxzF8AQyyMPItYG2QoBVJlQBNYvitGVviirxgx3is/edit#heading=h.famk8b8zyw41
