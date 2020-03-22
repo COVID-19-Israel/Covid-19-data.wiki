@@ -16,6 +16,9 @@ https://www.worldometers.info/coronavirus/
 Corona monitor app:
 https://shiny.john-coene.com/coronavirus/
 
+Data sheet with usefull links:
+https://docs.google.com/document/d/1mNdxzF8AQyyMPItYG2QoBVJlQBNYvitGVviirxgx3is/edit#heading=h.famk8b8zyw41
+
 Italy info, with visualization:
 https://cmmid.github.io/topics/covid19/current-patterns-transmission/italy-time-varying-transmission.html
 
