@@ -30,3 +30,6 @@ https://covid19dashboards.com/
 
 European data:
 https://ourworldindata.org/coronavirus-source-data
+
+Isreal:
+https://covid19data.co.il/
