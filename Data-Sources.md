@@ -9,6 +9,9 @@ China foucesed:
 
 * https://ncov.dxy.cn/ncovh5/view/pneumonia
 
+Korea:
+*https://www.cdc.go.kr/board/board.es?mid=&bid=0030
+
 Europe:
       * https://github.com/covid19-eu-zh/covid19-eu-data
 
