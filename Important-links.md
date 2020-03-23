@@ -1,3 +1,9 @@
+Very good site about US:
+https://covidtracking.com/
+
+Data scarper:
+https://coronadatascraper.com/#home
+
 links to WHO, CDC, and all state health departments in the US: 
 https://www.google.com/covid19/
 
